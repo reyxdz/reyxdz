@@ -1,15 +1,15 @@
 
       <svg
-        width="317.3999991416931"
+        width="304"
         height="165"
-        viewBox="0 0 317.3999991416931 165"
+        viewBox="0 0 304 165"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">StackOverRey&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1187, Total Commits  : 2833, Total PRs: 187, Total Issues: 98, Contributed to (last year): 11</desc>
+        <title id="titleId">hellmerey&#39;s GitHub Stats, Rank: A+</title>
+        <desc id="descId">Total Stars Earned: 1187, Total Commits  : 2834, Total PRs: 187, Total Issues: 98, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 17.30830474124084;
+        stroke-dashoffset: 17.304231448846185;
       }
     }
   
@@ -117,7 +117,7 @@
           rx="4.5"
           height="99%"
           stroke="#e4e2e2"
-          width="316.3999991416931"
+          width="303"
           fill="#151515"
           stroke-opacity="0"
         />
