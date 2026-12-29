@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">hellmerey&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1214, Total Commits  : 2854, Total PRs: 188, Total Issues: 101, Contributed to (last year): 11</desc>
+        <desc id="descId">Total Stars Earned: 1214, Total Commits  : 2860, Total PRs: 194, Total Issues: 109, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 16.957727414076977;
+        stroke-dashoffset: 16.310254706407598;
       }
     }
   
@@ -174,7 +174,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >188</text>
+      >194</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -189,7 +189,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >101</text>
+      >109</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
